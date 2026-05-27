@@ -1,0 +1,44 @@
+{
+  "cli_version": "0.6.3-nightly.202605200724.3a4c6f60",
+  "checkpoint_id": "69c8cd78ea3a",
+  "session_id": "e63dead0-9197-4da8-bbb3-f935a3e546c5",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-27T01:27:27.700054Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "hello.txt"
+  ],
+  "agent": "Qwen Code",
+  "model": "qwen3:8b",
+  "turn_id": "3843fe37defd",
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-05-27T01:27:27.697713Z",
+    "agent_lines": 1,
+    "agent_removed": 0,
+    "human_added": 8,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 9,
+    "total_lines_changed": 9,
+    "agent_percentage": 11.11111111111111,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 360,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".qwen/settings.json": 180,
+        ".qwen/settings.json.orig": 179,
+        "qwen-real-run.log": 1
+      }
+    }
+  ]
+}
