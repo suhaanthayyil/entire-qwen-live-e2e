@@ -1,0 +1,180 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen notification >/dev/null 2>&1 || true; fi'",
+            "name": "entire-notification",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen permission-request >/dev/null 2>&1 || true; fi'",
+            "name": "entire-permission-request",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen post-compact >/dev/null 2>&1 || true; fi'",
+            "name": "entire-post-compact",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen post-tool-use >/dev/null 2>&1 || true; fi'",
+            "name": "entire-post-tool-use",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen post-tool-use-failure >/dev/null 2>&1 || true; fi'",
+            "name": "entire-post-tool-use-failure",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen pre-compact >/dev/null 2>&1 || true; fi'",
+            "name": "entire-pre-compact",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen pre-tool-use >/dev/null 2>&1 || true; fi'",
+            "name": "entire-pre-tool-use",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen session-end >/dev/null 2>&1 || true; fi'",
+            "name": "entire-session-end",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen session-start >/dev/null 2>&1 || true; fi'",
+            "name": "entire-session-start",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen stop >/dev/null 2>&1 || true; fi'",
+            "name": "entire-stop",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen stop-failure >/dev/null 2>&1 || true; fi'",
+            "name": "entire-stop-failure",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen subagent-start >/dev/null 2>&1 || true; fi'",
+            "name": "entire-subagent-start",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen subagent-stop >/dev/null 2>&1 || true; fi'",
+            "name": "entire-subagent-stop",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "command": "sh -c 'if command -v '/opt/homebrew/bin/entire' >/dev/null 2>&1; then '/opt/homebrew/bin/entire' hooks qwen user-prompt-submit >/dev/null 2>&1 || true; fi'",
+            "name": "entire-user-prompt-submit",
+            "timeout": 10000,
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  },
+  "$version": 4
+}
